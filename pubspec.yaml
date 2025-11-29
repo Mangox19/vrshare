@@ -1,0 +1,46 @@
+name: vrshare
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  firebase_core: ^3.4.0
+  firebase_database: ^11.0.3
+  firebase_auth: ^5.3.1
+  firebase_storage: ^12.1.1
+  cloud_firestore: ^5.4.4
+  http: ^1.2.2
+  connectivity_plus: ^6.1.0
+  shared_preferences: ^2.2.2
+  image_picker: ^1.0.7
+  provider: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.4.0
+
+  
+  
+ 
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo.png"
+
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: assets/logo.png
+  android: true
+  ios: true

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "606390188102",
+    "project_id": "vrshare-6b1c8",
+    "storage_bucket": "vrshare-6b1c8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:606390188102:android:e00338d4fabf440d643247",
+        "android_client_info": {
+          "package_name": "com.example.vrshare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBy4_gk1D9s1vS1zmKffhEwJRI_LYkYVYk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
